@@ -1,0 +1,1 @@
+Create a rectangular base plate of length 80 mm, width 40 mm, and thickness 8 mm with four corner holes of diameter 5 mm.

@@ -1,0 +1,1 @@
+Create a hollow cylindrical spacer with outer diameter 40 mm, inner diameter 20 mm, and height 15 mm.
